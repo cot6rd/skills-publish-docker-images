@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   build-and-push:
-    runs-on: utuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
       - name: Log in to the Container registry
@@ -24,4 +24,4 @@ jobs:
         run:
           docker build . --tag ghcr.io/cot6rd/skills-publish-docker-images/stackoverflown:main
           docker push ghcr.io/cot6rd/skills-publish-docker-images/stackoverflown:main
-        
+          

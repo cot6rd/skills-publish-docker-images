@@ -10,7 +10,7 @@ on:
     branches:
       - main
   workflow_dispatch:
-      - name: meta
+      - name: Extract metadata for Docker
         id: meta
         uses: docker/metadata-action@v5
         with:
